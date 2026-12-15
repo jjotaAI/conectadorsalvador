@@ -30,7 +30,11 @@ Site estático, sem etapa de build. Os arquivos do site ficam na raiz do reposit
 
 A seção `#especialistas` reúne os profissionais por unidade: um índice com um cartão por unidade, o perfil do Dr. Filipe Rezende (`#video-dr-felipe`, com vídeo) o perfil do Dr. Marcus e do Dr. Saulo (`#bahia-ortognatica`) e o perfil do Dr. Lucas Cerqueira e da Dra. Carla Chagas (`#dr-lucas-dra-carla`, Salvador, Catu e Alagoinhas). Para incluir uma nova unidade, acrescente um cartão em `.units` e uma seção de perfil no mesmo padrão.
 
-Os botões de WhatsApp são rastreados pela tag do Google e pelo Pixel da Meta: ao mexer na página, não crie nem remova botões e mantenha o link e o texto de cada um.
+Logo depois do catálogo fica o bloco `#planos` ("Planos aceitos"), com os planos de cada profissional. Ao mudar os planos de alguém, atualize o bloco e o perfil da pessoa.
+
+Âncoras usadas por sitelinks do Google Ads: `#especialistas`, `#planos`, `#como-funciona` e `#duvidas`. Não renomeie esses `id`s.
+
+Os botões de WhatsApp são rastreados pela tag do Google e pelo Pixel da Meta: ao mexer na página, não crie nem remova botões e mantenha as classes de cada um. Todos os links usam a mesma mensagem pronta (agendar consulta pelo plano de saúde). Se o texto de um botão mudar, confira os acionadores no GTM.
 
 ## Visualizar localmente
 
