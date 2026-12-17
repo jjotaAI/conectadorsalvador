@@ -1,0 +1,14 @@
+{
+  "name": "criativos-conecta-dor-salvador",
+  "private": true,
+  "description": "Gerador dos criativos de Meta Ads da Conecta Dor Salvador (SVG editável → PNG final).",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "playwright": "^1.50.0"
+  }
+}
